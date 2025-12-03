@@ -16,7 +16,7 @@ num = str(random())
 while chances > 0:
     print('you have',chances,'chances left.')
     
-    n= str(input('Enter your Guess'))
+    n= str(input('Enter your Guess; '))
     if num == n:
         print('Great! you got it right')
         break
@@ -32,5 +32,5 @@ while chances > 0:
     cows = 0
 
     chances = chances - 1
-    
+    print('you have no chances left')
 print ('The correct answer is',num)
